@@ -1,0 +1,2071 @@
+{
+ "primarias": {
+  "DATE": {
+   "read": [
+    "admin",
+    "socio",
+    "dataentry",
+    "delivery",
+    "financeofficer",
+    "mailer",
+    "metricsanalyser",
+    "supportagent",
+    "whatsappseller",
+    "youtuber",
+    "analista",
+    "developer",
+    "cajero"
+   ],
+   "create": [
+    "admin",
+    "eventcoordinator",
+    "developer"
+   ]
+  },
+  "CLIENTE_ID": {
+   "read": [
+    "admin",
+    "socio",
+    "dataentry",
+    "delivery",
+    "mailer",
+    "metricsanalyser",
+    "salesmanager",
+    "supportagent",
+    "eventcoordinator",
+    "financeofficer",
+    "promotor",
+    "analista",
+    "developer",
+    "cajero"
+   ],
+   "create": [
+    "admin",
+    "promotor",
+    "socio",
+    "developer"
+   ]
+  },
+  "ACTIVO": {
+   "read": [
+    "admin",
+    "socio",
+    "dataentry",
+    "delivery",
+    "mailer",
+    "metricsanalyser",
+    "salesmanager",
+    "supportagent",
+    "promotor",
+    "analista",
+    "developer",
+    "cajero"
+   ],
+   "create": [
+    "admin",
+    "financeofficer",
+    "promotor",
+    "socio",
+    "developer"
+   ]
+  },
+  "FUENTE": {
+   "read": [
+    "admin"
+   ],
+   "create": [
+    "admin"
+   ]
+  },
+  "NOMBRE": {
+   "read": [
+    "admin",
+    "socio",
+    "dataentry",
+    "delivery",
+    "eventcoordinator",
+    "mailer",
+    "salesmanager",
+    "supportagent",
+    "promotor",
+    "analista",
+    "developer",
+    "cajero"
+   ],
+   "create": [
+    "admin",
+    "promotor",
+    "socio",
+    "developer"
+   ]
+  },
+  "APELLIDO": {
+   "read": [
+    "admin",
+    "socio",
+    "dataentry",
+    "delivery",
+    "salesmanager",
+    "promotor",
+    "analista",
+    "developer",
+    "cajero"
+   ],
+   "create": [
+    "admin",
+    "promotor",
+    "socio",
+    "developer"
+   ]
+  },
+  "EMAIL": {
+   "read": [
+    "admin",
+    "socio",
+    "dataentry",
+    "eventcoordinator",
+    "mailer",
+    "salesmanager",
+    "supportagent",
+    "promotor",
+    "analista",
+    "developer",
+    "cajero"
+   ],
+   "create": [
+    "admin",
+    "promotor",
+    "socio",
+    "developer"
+   ]
+  },
+  "EMAIL_VERIFICADO": {
+   "read": [
+    "admin"
+   ],
+   "create": [
+    "admin"
+   ]
+  },
+  "WHATSAPP": {
+   "read": [
+    "admin",
+    "socio",
+    "eventcoordinator",
+    "promotor",
+    "analista",
+    "developer",
+    "cajero"
+   ],
+   "create": [
+    "admin",
+    "dataentry",
+    "financeofficer",
+    "promotor",
+    "socio",
+    "developer"
+   ]
+  },
+  "DIRECENVIO": {
+   "read": [
+    "admin",
+    "socio",
+    "promotor",
+    "analista",
+    "developer",
+    "cajero"
+   ],
+   "create": [
+    "admin",
+    "dataentry",
+    "delivery",
+    "promotor",
+    "socio",
+    "developer"
+   ]
+  },
+  "PROVINCIA_PAIS": {
+   "read": [
+    "admin",
+    "socio",
+    "dataentry",
+    "delivery",
+    "mailer",
+    "salesmanager",
+    "supportagent",
+    "promotor",
+    "analista",
+    "developer",
+    "cajero"
+   ],
+   "create": [
+    "admin",
+    "financeofficer",
+    "promotor",
+    "socio",
+    "developer"
+   ]
+  },
+  "CP": {
+   "read": [
+    "admin",
+    "socio",
+    "promotor",
+    "analista",
+    "developer",
+    "cajero"
+   ],
+   "create": [
+    "admin",
+    "dataentry",
+    "delivery",
+    "financeofficer",
+    "promotor",
+    "socio",
+    "developer"
+   ]
+  },
+  "LATITUD": {
+   "read": [
+    "admin"
+   ],
+   "create": [
+    "admin"
+   ]
+  },
+  "LONGITUD": {
+   "read": [
+    "admin"
+   ],
+   "create": [
+    "admin"
+   ]
+  },
+  "ZONA": {
+   "read": [
+    "admin"
+   ],
+   "create": [
+    "admin"
+   ]
+  },
+  "DNI": {
+   "read": [
+    "admin",
+    "socio",
+    "promotor",
+    "analista",
+    "developer",
+    "cajero"
+   ],
+   "create": [
+    "admin",
+    "dataentry",
+    "delivery",
+    "promotor",
+    "socio",
+    "developer"
+   ]
+  },
+  "USUARIO_DB": {
+   "read": [
+    "admin"
+   ],
+   "create": [
+    "admin"
+   ]
+  },
+  "ROL": {
+   "read": [
+    "admin"
+   ],
+   "create": [
+    "admin"
+   ]
+  },
+  "ORIGEN_DB": {
+   "read": [
+    "admin"
+   ],
+   "create": [
+    "admin"
+   ]
+  },
+  "ADMINCOMENT": {
+   "read": [
+    "admin",
+    "socio",
+    "promotor",
+    "analista",
+    "developer",
+    "cajero"
+   ],
+   "create": [
+    "admin",
+    "financeofficer",
+    "salesmanager",
+    "promotor",
+    "socio",
+    "developer"
+   ]
+  },
+  "FECHA": {
+   "read": [
+    "admin"
+   ],
+   "create": [
+    "admin"
+   ]
+  },
+  "FECHA_ALTA": {
+   "read": [
+    "admin",
+    "socio",
+    "dataentry",
+    "mailer",
+    "promotor",
+    "analista",
+    "developer",
+    "cajero"
+   ],
+   "create": [
+    "admin",
+    "promotor",
+    "socio",
+    "developer"
+   ]
+  },
+  "FECHA_BAJA": {
+   "read": [
+    "admin",
+    "socio",
+    "dataentry",
+    "mailer",
+    "promotor",
+    "analista",
+    "developer",
+    "cajero"
+   ],
+   "create": [
+    "admin",
+    "promotor",
+    "socio",
+    "developer"
+   ]
+  },
+  "PASSWORD_HASH": {
+   "read": [
+    "admin",
+    "socio",
+    "promotor",
+    "analista",
+    "developer",
+    "cajero"
+   ],
+   "create": [
+    "admin",
+    "developer"
+   ]
+  },
+  "PASSWORD_SALT": {
+   "read": [
+    "admin",
+    "socio",
+    "promotor",
+    "analista",
+    "developer",
+    "cajero"
+   ],
+   "create": [
+    "admin",
+    "developer"
+   ]
+  }
+ },
+ "ventas": {
+  "DATE": {
+   "read": [
+    "admin",
+    "socio",
+    "dataentry",
+    "delivery",
+    "financeofficer",
+    "mailer",
+    "metricsanalyser",
+    "supportagent",
+    "promotor",
+    "analista",
+    "developer",
+    "cajero"
+   ],
+   "create": [
+    "promotor",
+    "socio",
+    "admin",
+    "developer",
+    "cajero"
+   ]
+  },
+  "JOBSTATUS": {
+   "read": [
+    "admin",
+    "socio",
+    "financeofficer",
+    "promotor",
+    "analista",
+    "developer",
+    "cajero"
+   ],
+   "create": [
+    "admin",
+    "dataentry",
+    "delivery",
+    "mailer",
+    "metricsanalyser",
+    "salesmanager",
+    "supportagent",
+    "promotor",
+    "socio",
+    "developer",
+    "cajero"
+   ]
+  },
+  "DELIVSTATUS": {
+   "read": [
+    "admin",
+    "socio",
+    "financeofficer",
+    "promotor",
+    "analista",
+    "developer",
+    "cajero"
+   ],
+   "create": [
+    "admin",
+    "dataentry",
+    "delivery",
+    "promotor",
+    "socio",
+    "developer",
+    "cajero"
+   ]
+  },
+  "DELIVDATESENT": {
+   "read": [
+    "admin",
+    "socio",
+    "promotor",
+    "analista",
+    "developer",
+    "cajero"
+   ],
+   "create": [
+    "admin",
+    "dataentry",
+    "delivery",
+    "youtuber",
+    "promotor",
+    "socio",
+    "developer",
+    "cajero"
+   ]
+  },
+  "DELIVDATERECEIVED": {
+   "read": [
+    "admin",
+    "socio",
+    "promotor",
+    "analista",
+    "developer",
+    "cajero"
+   ],
+   "create": [
+    "admin",
+    "dataentry",
+    "delivery",
+    "financeofficer",
+    "salesmanager",
+    "promotor",
+    "socio",
+    "developer",
+    "cajero"
+   ]
+  },
+  "DELIVERYCOMENT": {
+   "read": [
+    "admin",
+    "socio",
+    "dataentry",
+    "mailer",
+    "metricsanalyser",
+    "promotor",
+    "analista",
+    "developer",
+    "cajero"
+   ],
+   "create": [
+    "admin",
+    "delivery",
+    "whatsappseller",
+    "youtuber",
+    "promotor",
+    "socio",
+    "developer",
+    "cajero"
+   ]
+  },
+  "PAYMENTDATE": {
+   "read": [
+    "admin",
+    "socio",
+    "financeofficer",
+    "promotor",
+    "analista",
+    "developer",
+    "cajero"
+   ],
+   "create": [
+    "admin",
+    "dataentry",
+    "delivery",
+    "salesmanager",
+    "promotor",
+    "socio",
+    "developer",
+    "cajero"
+   ]
+  },
+  "STATUSFACT": {
+   "read": [
+    "admin",
+    "socio",
+    "delivery",
+    "financeofficer",
+    "promotor",
+    "analista",
+    "developer",
+    "cajero"
+   ],
+   "create": [
+    "admin",
+    "dataentry",
+    "promotor",
+    "socio",
+    "developer",
+    "cajero"
+   ]
+  },
+  "FINANCEOFFCOMENT": {
+   "read": [
+    "admin",
+    "socio",
+    "mailer",
+    "metricsanalyser",
+    "promotor",
+    "analista",
+    "developer",
+    "cajero"
+   ],
+   "create": [
+    "admin",
+    "financeofficer",
+    "promotor",
+    "socio",
+    "developer",
+    "cajero"
+   ]
+  },
+  "ORGANICKPI": {
+   "read": [
+    "admin",
+    "socio",
+    "promotor",
+    "analista",
+    "developer",
+    "cajero"
+   ],
+   "create": [
+    "admin",
+    "dataentry",
+    "metricsanalyser",
+    "whatsappseller",
+    "youtuber",
+    "promotor",
+    "socio",
+    "developer",
+    "cajero"
+   ]
+  },
+  "PAIDKPI": {
+   "read": [
+    "admin",
+    "socio",
+    "promotor",
+    "analista",
+    "developer",
+    "cajero"
+   ],
+   "create": [
+    "admin",
+    "dataentry",
+    "financeofficer",
+    "metricsanalyser",
+    "salesmanager",
+    "promotor",
+    "socio",
+    "developer",
+    "cajero"
+   ]
+  },
+  "SOCIALKPI": {
+   "read": [
+    "admin",
+    "socio",
+    "promotor",
+    "analista",
+    "developer",
+    "cajero"
+   ],
+   "create": [
+    "admin",
+    "dataentry",
+    "metricsanalyser",
+    "promotor",
+    "socio",
+    "developer",
+    "cajero"
+   ]
+  },
+  "REFERRALKPI": {
+   "read": [
+    "admin",
+    "socio",
+    "promotor",
+    "analista",
+    "developer",
+    "cajero"
+   ],
+   "create": [
+    "admin",
+    "dataentry",
+    "metricsanalyser",
+    "whatsappseller",
+    "youtuber",
+    "promotor",
+    "socio",
+    "developer",
+    "cajero"
+   ]
+  },
+  "DIRECTKPI": {
+   "read": [
+    "admin",
+    "socio",
+    "promotor",
+    "analista",
+    "developer",
+    "cajero"
+   ],
+   "create": [
+    "admin",
+    "dataentry",
+    "financeofficer",
+    "metricsanalyser",
+    "salesmanager",
+    "promotor",
+    "socio",
+    "developer",
+    "cajero"
+   ]
+  },
+  "LCP": {
+   "read": [
+    "admin",
+    "socio",
+    "promotor",
+    "analista",
+    "developer",
+    "cajero"
+   ],
+   "create": [
+    "admin",
+    "dataentry",
+    "metricsanalyser",
+    "promotor",
+    "socio",
+    "developer",
+    "cajero"
+   ]
+  },
+  "FID": {
+   "read": [
+    "admin",
+    "socio",
+    "promotor",
+    "analista",
+    "developer",
+    "cajero"
+   ],
+   "create": [
+    "admin",
+    "dataentry",
+    "metricsanalyser",
+    "whatsappseller",
+    "youtuber",
+    "promotor",
+    "socio",
+    "developer",
+    "cajero"
+   ]
+  },
+  "CLS": {
+   "read": [
+    "admin",
+    "socio",
+    "promotor",
+    "analista",
+    "developer",
+    "cajero"
+   ],
+   "create": [
+    "admin",
+    "dataentry",
+    "financeofficer",
+    "metricsanalyser",
+    "salesmanager",
+    "promotor",
+    "socio",
+    "developer",
+    "cajero"
+   ]
+  },
+  "CTR": {
+   "read": [
+    "admin",
+    "socio",
+    "promotor",
+    "analista",
+    "developer",
+    "cajero"
+   ],
+   "create": [
+    "admin",
+    "dataentry",
+    "metricsanalyser",
+    "promotor",
+    "socio",
+    "developer",
+    "cajero"
+   ]
+  },
+  "KWRANKING": {
+   "read": [
+    "admin",
+    "socio",
+    "promotor",
+    "analista",
+    "developer",
+    "cajero"
+   ],
+   "create": [
+    "admin",
+    "dataentry",
+    "metricsanalyser",
+    "whatsappseller",
+    "youtuber",
+    "promotor",
+    "socio",
+    "developer",
+    "cajero"
+   ]
+  },
+  "PRIMARYKW": {
+   "read": [
+    "admin",
+    "socio",
+    "promotor",
+    "analista",
+    "developer",
+    "cajero"
+   ],
+   "create": [
+    "admin",
+    "dataentry",
+    "financeofficer",
+    "metricsanalyser",
+    "salesmanager",
+    "promotor",
+    "socio",
+    "developer",
+    "cajero"
+   ]
+  },
+  "SECONDARYKW": {
+   "read": [
+    "admin",
+    "socio",
+    "promotor",
+    "analista",
+    "developer",
+    "cajero"
+   ],
+   "create": [
+    "admin",
+    "dataentry",
+    "metricsanalyser",
+    "promotor",
+    "socio",
+    "developer",
+    "cajero"
+   ]
+  },
+  "BACKLINKS": {
+   "read": [
+    "admin",
+    "socio",
+    "promotor",
+    "analista",
+    "developer",
+    "cajero"
+   ],
+   "create": [
+    "admin",
+    "dataentry",
+    "metricsanalyser",
+    "whatsappseller",
+    "youtuber",
+    "promotor",
+    "socio",
+    "developer",
+    "cajero"
+   ]
+  },
+  "NPS": {
+   "read": [
+    "admin",
+    "socio",
+    "promotor",
+    "analista",
+    "developer",
+    "cajero"
+   ],
+   "create": [
+    "admin",
+    "dataentry",
+    "financeofficer",
+    "metricsanalyser",
+    "salesmanager",
+    "promotor",
+    "socio",
+    "developer",
+    "cajero"
+   ]
+  },
+  "ENGAGEMENT RATE": {
+   "read": [
+    "admin",
+    "socio",
+    "mailer",
+    "promotor",
+    "analista",
+    "developer",
+    "cajero"
+   ],
+   "create": [
+    "admin",
+    "dataentry",
+    "metricsanalyser",
+    "promotor",
+    "socio",
+    "developer",
+    "cajero"
+   ]
+  },
+  "METRICSACOMENT": {
+   "read": [
+    "admin",
+    "socio",
+    "mailer",
+    "promotor",
+    "analista",
+    "developer",
+    "cajero"
+   ],
+   "create": [
+    "admin",
+    "dataentry",
+    "metricsanalyser",
+    "whatsappseller",
+    "youtuber",
+    "promotor",
+    "socio",
+    "developer",
+    "cajero"
+   ]
+  },
+  "USUARIO_DB": {
+   "read": [
+    "admin"
+   ],
+   "create": [
+    "admin"
+   ]
+  },
+  "ROL": {
+   "read": [
+    "admin"
+   ],
+   "create": [
+    "admin"
+   ]
+  },
+  "ORIGEN_DB": {
+   "read": [
+    "admin"
+   ],
+   "create": [
+    "admin"
+   ]
+  },
+  "FUENTE": {
+   "read": [
+    "admin",
+    "socio",
+    "promotor",
+    "analista",
+    "dataentry",
+    "developer",
+    "cajero"
+   ],
+   "create": [
+    "admin",
+    "promotor",
+    "socio",
+    "developer",
+    "cajero"
+   ]
+  },
+  "FECHA": {
+   "read": [
+    "admin"
+   ],
+   "create": [
+    "admin"
+   ]
+  }
+ },
+ "promotion": {
+  "DATE": {
+   "read": [
+    "admin",
+    "socio",
+    "dataentry",
+    "mailer",
+    "metricsanalyser",
+    "webcopywriter",
+    "promotor",
+    "analista",
+    "developer"
+   ],
+   "create": [
+    "salesmanager",
+    "promotor",
+    "socio",
+    "admin",
+    "developer"
+   ]
+  },
+  "WEBARTDATE": {
+   "read": [
+    "admin",
+    "socio",
+    "promotor",
+    "analista",
+    "developer"
+   ],
+   "create": [
+    "admin",
+    "dataentry",
+    "webcopywriter",
+    "youtuber",
+    "promotor",
+    "socio",
+    "developer"
+   ]
+  },
+  "WEBARTICLE": {
+   "read": [
+    "admin",
+    "socio",
+    "promotor",
+    "analista",
+    "developer"
+   ],
+   "create": [
+    "admin",
+    "dataentry",
+    "webcopywriter",
+    "promotor",
+    "socio",
+    "developer"
+   ]
+  },
+  "WEBTOPICS": {
+   "read": [
+    "admin",
+    "socio",
+    "mailer",
+    "promotor",
+    "analista",
+    "developer"
+   ],
+   "create": [
+    "admin",
+    "dataentry",
+    "webcopywriter",
+    "youtuber",
+    "promotor",
+    "socio",
+    "developer"
+   ]
+  },
+  "BACKLINKS": {
+   "read": [
+    "admin",
+    "socio",
+    "promotor",
+    "analista",
+    "developer"
+   ],
+   "create": [
+    "admin",
+    "dataentry",
+    "metricsanalyser",
+    "smediaseller",
+    "webcopywriter",
+    "promotor",
+    "socio",
+    "developer"
+   ]
+  },
+  "WEBCWCOMENT": {
+   "read": [
+    "admin",
+    "socio",
+    "dataentry",
+    "promotor",
+    "analista",
+    "developer"
+   ],
+   "create": [
+    "admin",
+    "salesmanager",
+    "webcopywriter",
+    "promotor",
+    "socio",
+    "developer"
+   ]
+  },
+  "FACEBOOKDOPDATE": {
+   "read": [
+    "admin",
+    "socio",
+    "promotor",
+    "analista",
+    "developer"
+   ],
+   "create": [
+    "admin",
+    "dataentry",
+    "financeofficer",
+    "salesmanager",
+    "smediaseller",
+    "promotor",
+    "socio",
+    "developer"
+   ]
+  },
+  "INSTAGRAMDOPDATE": {
+   "read": [
+    "admin",
+    "socio",
+    "promotor",
+    "analista",
+    "developer"
+   ],
+   "create": [
+    "admin",
+    "dataentry",
+    "smediaseller",
+    "youtuber",
+    "promotor",
+    "socio",
+    "developer"
+   ]
+  },
+  "LINKEDINDOPDATE": {
+   "read": [
+    "admin",
+    "socio",
+    "promotor",
+    "analista",
+    "developer"
+   ],
+   "create": [
+    "admin",
+    "dataentry",
+    "smediaseller",
+    "promotor",
+    "socio",
+    "developer"
+   ]
+  },
+  "TIKTOKDOPDATE": {
+   "read": [
+    "admin",
+    "socio",
+    "promotor",
+    "analista",
+    "developer"
+   ],
+   "create": [
+    "admin",
+    "dataentry",
+    "smediaseller",
+    "promotor",
+    "socio",
+    "developer"
+   ]
+  },
+  "SOCMEDSCOMENT": {
+   "read": [
+    "admin",
+    "socio",
+    "dataentry",
+    "mailer",
+    "metricsanalyser",
+    "promotor",
+    "analista",
+    "developer"
+   ],
+   "create": [
+    "admin",
+    "salesmanager",
+    "smediaseller",
+    "promotor",
+    "socio",
+    "developer"
+   ]
+  },
+  "YOUTVIDEODATE": {
+   "read": [
+    "admin",
+    "socio",
+    "promotor",
+    "analista",
+    "developer"
+   ],
+   "create": [
+    "admin",
+    "dataentry",
+    "salesmanager",
+    "youtuber",
+    "promotor",
+    "socio",
+    "developer"
+   ]
+  },
+  "YOUTCHANNEL": {
+   "read": [
+    "admin",
+    "socio",
+    "dataentry",
+    "mailer",
+    "metricsanalyser",
+    "youtuber",
+    "promotor",
+    "analista",
+    "developer"
+   ],
+   "create": [
+    "admin",
+    "youtuber",
+    "promotor",
+    "socio",
+    "developer"
+   ]
+  },
+  "YOUTPCOMENT": {
+   "read": [
+    "admin",
+    "socio",
+    "dataentry",
+    "mailer",
+    "metricsanalyser",
+    "youtuber",
+    "promotor",
+    "analista",
+    "developer"
+   ],
+   "create": [
+    "admin",
+    "youtuber",
+    "promotor",
+    "socio",
+    "developer"
+   ]
+  },
+  "MAILDATE": {
+   "read": [
+    "admin",
+    "socio",
+    "promotor",
+    "analista",
+    "developer"
+   ],
+   "create": [
+    "admin",
+    "campaigner",
+    "dataentry",
+    "mailer",
+    "promotor",
+    "socio",
+    "developer"
+   ]
+  },
+  "MAILERCOMENT": {
+   "read": [
+    "admin",
+    "socio",
+    "dataentry",
+    "metricsanalyser",
+    "promotor",
+    "analista",
+    "developer"
+   ],
+   "create": [
+    "admin",
+    "campaigner",
+    "mailer",
+    "promotor",
+    "socio",
+    "developer"
+   ]
+  },
+  "NEWSLETTERDATE": {
+   "read": [
+    "admin",
+    "socio",
+    "promotor",
+    "analista",
+    "developer"
+   ],
+   "create": [
+    "admin",
+    "dataentry",
+    "mailer",
+    "salesmanager",
+    "promotor",
+    "socio",
+    "developer"
+   ]
+  },
+  "NEWSLWCOMENT": {
+   "read": [
+    "admin",
+    "socio",
+    "dataentry",
+    "metricsanalyser",
+    "promotor",
+    "analista",
+    "developer"
+   ],
+   "create": [
+    "admin",
+    "campaigner",
+    "mailer",
+    "whatsappseller",
+    "promotor",
+    "socio",
+    "developer"
+   ]
+  },
+  "STATUSCAMPAÑA": {
+   "read": [
+    "admin",
+    "mailer",
+    "promotor",
+    "socio",
+    "analista",
+    "developer"
+   ],
+   "create": [
+    "promotor",
+    "socio",
+    "admin",
+    "developer"
+   ]
+  },
+  "CONTENTCAMPAÑA": {
+   "read": [
+    "admin",
+    "mailer",
+    "promotor",
+    "socio",
+    "analista",
+    "developer"
+   ],
+   "create": [
+    "promotor",
+    "socio",
+    "admin",
+    "developer"
+   ]
+  },
+  "CPÑASCOMENT": {
+   "read": [
+    "admin",
+    "mailer",
+    "promotor",
+    "socio",
+    "analista",
+    "developer"
+   ],
+   "create": [
+    "promotor",
+    "socio",
+    "admin",
+    "developer"
+   ]
+  },
+  "WHAPDATE": {
+   "read": [
+    "admin",
+    "socio",
+    "promotor",
+    "analista",
+    "developer"
+   ],
+   "create": [
+    "admin",
+    "dataentry",
+    "whatsappseller",
+    "promotor",
+    "socio",
+    "developer"
+   ]
+  },
+  "WHAPPSALES": {
+   "read": [
+    "admin",
+    "socio",
+    "dataentry",
+    "mailer",
+    "metricsanalyser",
+    "promotor",
+    "analista",
+    "developer"
+   ],
+   "create": [
+    "admin",
+    "salesmanager",
+    "whatsappseller",
+    "promotor",
+    "socio",
+    "developer"
+   ]
+  },
+  "WHAPCOMMENT": {
+   "read": [
+    "admin",
+    "socio",
+    "dataentry",
+    "mailer",
+    "metricsanalyser",
+    "promotor",
+    "analista",
+    "developer"
+   ],
+   "create": [
+    "admin",
+    "salesmanager",
+    "whatsappseller",
+    "promotor",
+    "socio",
+    "developer"
+   ]
+  },
+  "SALESMANAGCOMENTS": {
+   "read": [
+    "admin",
+    "socio",
+    "dataentry",
+    "financeofficer",
+    "metricsanalyser",
+    "supportagent",
+    "promotor",
+    "analista",
+    "developer"
+   ],
+   "create": [
+    "admin",
+    "salesmanager",
+    "webcopywriter",
+    "whatsappseller",
+    "promotor",
+    "socio",
+    "developer"
+   ]
+  },
+  "USUARIO_DB": {
+   "read": [
+    "admin"
+   ],
+   "create": [
+    "admin"
+   ]
+  },
+  "ROL": {
+   "read": [
+    "admin"
+   ],
+   "create": [
+    "admin"
+   ]
+  },
+  "ORIGEN_DB": {
+   "read": [
+    "admin"
+   ],
+   "create": [
+    "admin"
+   ]
+  },
+  "FUENTE": {
+   "read": [
+    "admin",
+    "socio",
+    "promotor",
+    "analista",
+    "dataentry",
+    "developer"
+   ],
+   "create": [
+    "admin",
+    "promotor",
+    "socio",
+    "developer"
+   ]
+  },
+  "FECHA": {
+   "read": [
+    "admin"
+   ],
+   "create": [
+    "admin"
+   ]
+  }
+ },
+ "servclient": {
+  "DATE": {
+   "read": [
+    "admin",
+    "socio",
+    "dataentry",
+    "eventcoordinator",
+    "mailer",
+    "metricsanalyser",
+    "productmanager",
+    "promotor",
+    "analista",
+    "developer"
+   ],
+   "create": [
+    "promotor",
+    "socio",
+    "admin",
+    "developer"
+   ]
+  },
+  "CLIENTPREFER": {
+   "read": [
+    "admin"
+   ],
+   "create": [
+    "admin"
+   ]
+  },
+  "CLIENTCOMENT": {
+   "read": [
+    "admin"
+   ],
+   "create": [
+    "admin"
+   ]
+  },
+  "HISTCOMPRAS": {
+   "read": [
+    "admin",
+    "socio",
+    "dataentry",
+    "financeofficer",
+    "mailer",
+    "supportagent",
+    "promotor",
+    "analista",
+    "developer",
+    "cajero"
+   ],
+   "create": [
+    "admin",
+    "youtuber",
+    "promotor",
+    "socio",
+    "developer",
+    "cajero"
+   ]
+  },
+  "STATUSPRODUCTO": {
+   "read": [
+    "admin",
+    "socio",
+    "delivery",
+    "eventcoordinator",
+    "financeofficer",
+    "mailer",
+    "metricsanalyser",
+    "webcopywriter",
+    "promotor",
+    "analista",
+    "developer"
+   ],
+   "create": [
+    "admin",
+    "productmanager",
+    "youtuber",
+    "promotor",
+    "socio",
+    "developer"
+   ]
+  },
+  "FEEDBACK_PRODUCTO": {
+   "read": [
+    "admin",
+    "socio",
+    "delivery",
+    "eventcoordinator",
+    "financeofficer",
+    "mailer",
+    "metricsanalyser",
+    "salesmanager",
+    "youtuber",
+    "promotor",
+    "analista",
+    "developer"
+   ],
+   "create": [
+    "admin",
+    "dataentry",
+    "productmanager",
+    "supportagent",
+    "promotor",
+    "socio",
+    "developer"
+   ]
+  },
+  "PRODUCTSMERCOMENTS": {
+   "read": [
+    "admin",
+    "socio",
+    "dataentry",
+    "delivery",
+    "eventcoordinator",
+    "financeofficer",
+    "mailer",
+    "metricsanalyser",
+    "youtuber",
+    "promotor",
+    "analista",
+    "developer"
+   ],
+   "create": [
+    "admin",
+    "productmanager",
+    "supportagent",
+    "promotor",
+    "socio",
+    "developer"
+   ]
+  },
+  "STATUSEVENTO": {
+   "read": [
+    "admin",
+    "socio",
+    "financeofficer",
+    "mailer",
+    "metricsanalyser",
+    "salesmanager",
+    "supportagent",
+    "webcopywriter",
+    "youtuber",
+    "promotor",
+    "analista",
+    "developer"
+   ],
+   "create": [
+    "admin",
+    "dataentry",
+    "eventcoordinator",
+    "promotor",
+    "socio",
+    "developer"
+   ]
+  },
+  "EVENTDATE": {
+   "read": [
+    "admin",
+    "mailer",
+    "metricsanalyser",
+    "promotor",
+    "socio",
+    "analista",
+    "developer"
+   ],
+   "create": [
+    "promotor",
+    "socio",
+    "admin",
+    "developer"
+   ]
+  },
+  "EVENTNAME": {
+   "read": [
+    "admin",
+    "socio",
+    "financeofficer",
+    "mailer",
+    "metricsanalyser",
+    "salesmanager",
+    "supportagent",
+    "webcopywriter",
+    "youtuber",
+    "promotor",
+    "analista",
+    "developer"
+   ],
+   "create": [
+    "admin",
+    "dataentry",
+    "eventcoordinator",
+    "promotor",
+    "socio",
+    "developer"
+   ]
+  },
+  "EVENTSCOMENTS": {
+   "read": [
+    "admin",
+    "socio",
+    "financeofficer",
+    "mailer",
+    "metricsanalyser",
+    "salesmanager",
+    "supportagent",
+    "webcopywriter",
+    "promotor",
+    "analista",
+    "developer"
+   ],
+   "create": [
+    "admin",
+    "dataentry",
+    "eventcoordinator",
+    "promotor",
+    "socio",
+    "developer"
+   ]
+  },
+  "STATUSTICKET": {
+   "read": [
+    "admin",
+    "socio",
+    "delivery",
+    "eventcoordinator",
+    "metricsanalyser",
+    "productmanager",
+    "promotor",
+    "analista",
+    "developer"
+   ],
+   "create": [
+    "admin",
+    "dataentry",
+    "supportagent",
+    "promotor",
+    "socio",
+    "developer"
+   ]
+  },
+  "HISTTICKETS": {
+   "read": [
+    "admin",
+    "socio",
+    "delivery",
+    "eventcoordinator",
+    "metricsanalyser",
+    "productmanager",
+    "promotor",
+    "analista",
+    "developer"
+   ],
+   "create": [
+    "admin",
+    "dataentry",
+    "salesmanager",
+    "supportagent",
+    "promotor",
+    "socio",
+    "developer"
+   ]
+  },
+  "MOTIVOSBAJA": {
+   "read": [
+    "admin",
+    "socio",
+    "delivery",
+    "eventcoordinator",
+    "financeofficer",
+    "mailer",
+    "metricsanalyser",
+    "productmanager",
+    "promotor",
+    "analista",
+    "developer"
+   ],
+   "create": [
+    "admin",
+    "supportagent",
+    "promotor",
+    "socio",
+    "developer"
+   ]
+  },
+  "SUPPAGENTCOMENT": {
+   "read": [
+    "admin",
+    "socio",
+    "delivery",
+    "eventcoordinator",
+    "financeofficer",
+    "mailer",
+    "metricsanalyser",
+    "productmanager",
+    "promotor",
+    "analista",
+    "developer"
+   ],
+   "create": [
+    "admin",
+    "dataentry",
+    "supportagent",
+    "promotor",
+    "socio",
+    "developer"
+   ]
+  },
+  "USUARIO_DB": {
+   "read": [
+    "admin"
+   ],
+   "create": [
+    "admin"
+   ]
+  },
+  "ROL": {
+   "read": [
+    "admin"
+   ],
+   "create": [
+    "admin"
+   ]
+  },
+  "ORIGEN_DB": {
+   "read": [
+    "admin"
+   ],
+   "create": [
+    "admin"
+   ]
+  },
+  "FUENTE": {
+   "read": [
+    "admin",
+    "socio",
+    "promotor",
+    "analista",
+    "dataentry",
+    "developer"
+   ],
+   "create": [
+    "admin",
+    "promotor",
+    "socio",
+    "developer"
+   ]
+  },
+  "FECHA": {
+   "read": [
+    "admin"
+   ],
+   "create": [
+    "admin"
+   ]
+  }
+ },
+ "empleados": {
+  "DATE": {
+   "read": [
+    "admin",
+    "socio",
+    "analista",
+    "developer"
+   ],
+   "create": [
+    "admin",
+    "developer"
+   ]
+  },
+  "EMPLE_ID": {
+   "read": [
+    "admin"
+   ],
+   "create": [
+    "admin"
+   ]
+  },
+  "ACTIVO": {
+   "read": [
+    "admin"
+   ],
+   "create": [
+    "admin"
+   ]
+  },
+  "USUARIO_DB": {
+   "read": [
+    "admin"
+   ],
+   "create": [
+    "admin"
+   ]
+  },
+  "ROL": {
+   "read": [
+    "admin",
+    "socio",
+    "analista",
+    "developer"
+   ],
+   "create": [
+    "admin",
+    "developer"
+   ]
+  },
+  "LABORAL": {
+   "read": [
+    "admin"
+   ],
+   "create": [
+    "admin"
+   ]
+  },
+  "WORKER_MAIL": {
+   "read": [
+    "admin",
+    "socio",
+    "analista",
+    "developer"
+   ],
+   "create": [
+    "admin",
+    "developer"
+   ]
+  },
+  "WORKER_MAIL_VERIFICADO": {
+   "read": [
+    "admin",
+    "socio",
+    "analista",
+    "developer"
+   ],
+   "create": [
+    "admin",
+    "developer"
+   ]
+  },
+  "WORKERWHAPP": {
+   "read": [
+    "admin",
+    "socio",
+    "analista",
+    "developer"
+   ],
+   "create": [
+    "admin",
+    "developer"
+   ]
+  },
+  "DIREWORKER": {
+   "read": [
+    "admin"
+   ],
+   "create": [
+    "admin"
+   ]
+  },
+  "PROVINCIA_PAIS": {
+   "read": [
+    "admin"
+   ],
+   "create": [
+    "admin"
+   ]
+  },
+  "CP": {
+   "read": [
+    "admin"
+   ],
+   "create": [
+    "admin"
+   ]
+  },
+  "LATITUD": {
+   "read": [
+    "admin"
+   ],
+   "create": [
+    "admin"
+   ]
+  },
+  "LONGITUD": {
+   "read": [
+    "admin"
+   ],
+   "create": [
+    "admin"
+   ]
+  },
+  "ZONA": {
+   "read": [
+    "admin"
+   ],
+   "create": [
+    "admin"
+   ]
+  },
+  "DNI": {
+   "read": [
+    "admin"
+   ],
+   "create": [
+    "admin"
+   ]
+  },
+  "SALUD": {
+   "read": [
+    "admin"
+   ],
+   "create": [
+    "admin"
+   ]
+  },
+  "PERFIL_FISICO": {
+   "read": [
+    "admin"
+   ],
+   "create": [
+    "admin"
+   ]
+  },
+  "FOTOWORKER": {
+   "read": [
+    "admin"
+   ],
+   "create": [
+    "admin"
+   ]
+  },
+  "AUDIOWORKER": {
+   "read": [
+    "admin"
+   ],
+   "create": [
+    "admin"
+   ]
+  },
+  "MOVILIDAD": {
+   "read": [
+    "admin"
+   ],
+   "create": [
+    "admin"
+   ]
+  },
+  "CONTACTO_SEGURIDAD": {
+   "read": [
+    "admin"
+   ],
+   "create": [
+    "admin"
+   ]
+  },
+  "FECHA_ALTA": {
+   "read": [
+    "admin"
+   ],
+   "create": [
+    "admin"
+   ]
+  },
+  "FECHA_BAJA": {
+   "read": [
+    "admin"
+   ],
+   "create": [
+    "admin"
+   ]
+  },
+  "TEL_EMPRESA": {
+   "read": [
+    "admin"
+   ],
+   "create": [
+    "admin"
+   ]
+  },
+  "ADMINCOMENT": {
+   "read": [
+    "admin"
+   ],
+   "create": [
+    "admin"
+   ]
+  },
+  "PASSWORD_HASH": {
+   "read": [
+    "admin"
+   ],
+   "create": [
+    "admin"
+   ]
+  },
+  "PASSWORD_SALT": {
+   "read": [
+    "admin"
+   ],
+   "create": [
+    "admin"
+   ]
+  }
+ }
+}

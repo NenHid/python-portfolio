@@ -1,0 +1,31 @@
+fastapi==0.115.0    #API web
+uvicorn==0.30.6 #Servidor ASGI
+jinja2==3.1.4   #Templates HTML
+pydantic==2.9.2 #Validación de datos
+pydantic-settings==2.5.2    #Validación de datos
+python-dotenv==1.0.1    #Variables de entorno
+python-multipart==0.0.12    #Formularios
+email-validator>=2.0    #Validacion de emails
+
+# ── Auth ──
+sqlalchemy[asyncio]>=2.0    #ORM + SQLite asincrono
+aiosqlite                   #ORM + SQLite asincrono
+asyncpg  # Para PostgreSQL en producción
+passlib[bcrypt]>=1.7                                    #Hash de contrasenas
+bcrypt<5.0  # bcrypt 5.0 rompe con passwords >72 bytes  #Hash de contrasenas
+python-jose[cryptography]>=3.3  #JWT
+cryptography>=42.0  #Cifrado del token OAuth de Google Drive (evidencia de emergencia)
+
+# Descargas
+openpyxl>=3.1                #Descarga XLSX
+python-docx>=1.1             #Descarga DOCX
+reportlab>=4.1               #Descarga PDF
+
+# PostgreSQL (migración/producción)
+psycopg2-binary>=2.9         #PostgreSQL
+
+# Recorrido / mapas
+requests>=2.31               #Geocodificación y OSRM
+
+# Vigía del túnel (servicio docker "vigia": reinicia contenedores)
+docker>=7.0                  #API de Docker para vigilar_tunel_docker.py

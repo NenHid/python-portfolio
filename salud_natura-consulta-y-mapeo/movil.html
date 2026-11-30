@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Consulta Móvil — Salud Natura</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Segoe UI,sans-serif}
+html,body{width:100%;max-width:100%;overflow-x:hidden}
+body{background:#0a1a0d;color:#e8e0d0;min-height:100dvh;display:flex;flex-direction:column}
+header{background:#0d2312;padding:12px 16px;border-bottom:1px solid #2a4a2e;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+header .logo{font-size:15px;font-weight:bold;color:#d4af37;letter-spacing:1px;flex:1}
+header .sub{font-size:10px;color:#9a9a8a}
+main{flex:1;padding:12px 16px;overflow-y:auto;display:flex;flex-direction:column;width:100%;max-width:100%}
+.card{background:#162618;border:1px solid #2a4a2e;border-radius:8px;padding:14px;margin-bottom:12px;max-width:100%}
+.card h3{color:#d4af37;font-size:13px;margin-bottom:10px}
+label{display:block;font-size:11px;color:#9a9a8a;margin:8px 0 3px}
+input,select{width:100%;padding:11px;background:#0f2a16;color:#e8e0d0;border:1px solid #2a4a2e;border-radius:6px;font-size:14px;outline:none}
+input:focus,select:focus{border-color:#d4af37}
+.btn{display:block;width:100%;padding:13px;border:none;border-radius:6px;font-size:14px;font-weight:bold;cursor:pointer}
+.btn-ok{background:#40c040;color:#fff;margin-top:14px}
+.btn-ok:disabled{background:#2a6a2a;opacity:.7;cursor:default}
+.btn-cerrar{background:#555;color:#fff;margin-top:8px}
+.btn-volver{background:#4060c0;color:#fff;margin-top:8px}
+.btn-eco{background:#709070;color:#fff}
+.btn-eco:disabled{background:#4a5a4a;opacity:.6;cursor:default}
+.btn-reset{background:#8a6a20;color:#fff;margin-top:8px}
+#err,#err2,#err3{color:#e06060;font-size:12px;margin-top:8px;min-height:15px}
+.pantalla{display:none;flex:1;flex-direction:column}
+.pantalla.activa{display:flex}
+.dbg{background:#0d1f13;border:1px solid #1e3222;border-radius:6px;margin-bottom:10px;overflow:hidden}
+.dbg-head{background:#132a18;color:#d4af37;font-size:12px;font-weight:bold;padding:8px 10px;cursor:pointer;user-select:none}
+.dbg-head small{color:#9a9a8a;font-weight:normal;float:right}
+.dbg-body{max-height:280px;overflow-y:auto;display:none}
+.dbg.abierto .dbg-body{display:block}
+.fila{padding:9px 10px;border-top:1px solid #1e3222;display:flex;gap:10px;align-items:flex-start;cursor:pointer;user-select:none}
+.fila input{width:auto;margin-top:3px;flex:none;transform:scale(1.3)}
+.fila .nom{font-size:13px;font-weight:bold}
+.fila .det{font-size:11px;color:#9a9a8a;word-break:break-all}
+.fila.sel{background:#1a3a20}
+.fila.sel .nom{color:#40c040}
+.barra-res{position:sticky;bottom:0;background:#0d1f13;padding:10px 4px 6px;border-top:1px solid #2a4a2e}
+#resumen{font-size:12px;color:#d4af37;margin-bottom:6px}
+aviso{display:block;font-size:11px;color:#709070;margin-top:6px}
+.cargando{padding:20px;text-align:center;color:#9a9a8a;font-size:13px}
+.vacio{padding:14px;text-align:center;color:#9a9a8a;font-size:12px}
+@media (max-width:480px){
+  body{font-size:16px}
+  main{padding:10px}
+  .card{padding:18px;border-radius:10px}
+  .card h3{font-size:19px;margin-bottom:12px}
+  label{font-size:15px;margin:12px 0 5px}
+  input,select{padding:16px 14px;font-size:18px;border-radius:8px;-webkit-appearance:none;appearance:none}
+  .btn{padding:17px;font-size:18px;border-radius:8px}
+  header{padding:14px 16px}
+  header .logo{font-size:19px}
+  header .sub{font-size:13px}
+  .fila{padding:14px 10px}
+  .fila .nom{font-size:17px}
+  .fila .det{font-size:14px}
+  .fila input{transform:scale(1.5)}
+  .dbg-head{font-size:16px;padding:12px 10px}
+  #err,#err2,#err3{font-size:15px}
+  aviso{font-size:14px;line-height:1.5}
+  #resumen{font-size:15px}
+  .cargando{font-size:16px;padding:24px}
+}
+@media (min-width:481px) and (max-width:1024px){
+  body{font-size:17px}
+  main{padding:0 12px}
+  .card h3{font-size:20px}
+  label{font-size:15px}
+  input,select{font-size:18px;padding:16px 14px}
+  .btn{font-size:18px;padding:17px}
+  header .logo{font-size:20px}
+  header .sub{font-size:14px}
+  .fila .nom{font-size:18px}
+  .fila .det{font-size:15px}
+  .dbg-head{font-size:17px}
+  aviso{font-size:15px}
+}
+@media (min-width:1025px){
+  main{max-width:760px;margin:0 auto;padding-top:24px}
+}
+</style>
+</head>
+<body>
+<header>
+  <span class="logo">🛡️ SALUD NATURA</span>
+  <span class="sub" id="usr-info"></span>
+</header>
+<main>
+
+<div class="pantalla activa" id="pant-login">
+  <div class="card">
+    <h3>🔐 IDENTIFICACIÓN</h3>
+    <label>ROL</label>
+    <select id="login-rol">
+      <option value="admin">ADMIN</option>
+      <option value="promotor">PROMOTOR</option>
+      <option value="socio">SOCIO</option>
+      <option value="analista">ANALISTA</option>
+      <option value="delivery">DELIVERY</option>
+      <option value="cajero">CAJERO</option>
+    </select>
+    <label>NOMBRE + APELLIDO</label>
+    <input id="login-nombre" type="text" placeholder="Ej: Juan Pérez" autocomplete="off">
+    <label>EMAIL</label>
+    <input id="login-email" type="email" placeholder="tucorreo@email.com" autocomplete="off">
+    <label>CONTRASEÑA</label>
+    <input id="login-pass" type="password" placeholder="••••••" autocomplete="off">
+    <button class="btn btn-ok" id="btn-login" onclick="identificar()">🔓 INGRESAR</button>
+    <div id="err"></div>
+    <aviso>Usá las mismas credenciales de la aplicación de escritorio (rol, nombre completo, email y contraseña).</aviso>
+    <button class="btn btn-reset" onclick="verPantalla('pant-reset')">🔑 Olvidé mi contraseña</button>
+  </div>
+</div>
+
+<div class="pantalla" id="pant-reset">
+  <div class="card">
+    <h3>🔑 RECUPERAR CONTRASEÑA</h3>
+    <label>ROL</label>
+    <select id="reset-rol">
+      <option value="admin">ADMIN</option>
+      <option value="promotor">PROMOTOR</option>
+      <option value="socio">SOCIO</option>
+      <option value="analista">ANALISTA</option>
+      <option value="delivery">DELIVERY</option>
+      <option value="cajero">CAJERO</option>
+    </select>
+    <label>NOMBRE + APELLIDO</label>
+    <input id="reset-nombre" type="text" placeholder="Ej: Juan Pérez" autocomplete="off">
+    <label>EMAIL</label>
+    <input id="reset-email" type="email" placeholder="tucorreo@email.com" autocomplete="off">
+    <label>NUEVA CONTRASEÑA (mínimo 6 caracteres)</label>
+    <input id="reset-nueva" type="password" placeholder="••••••" autocomplete="off">
+    <label>CONFIRMAR NUEVA CONTRASEÑA</label>
+    <input id="reset-conf" type="password" placeholder="••••••" autocomplete="off">
+    <button class="btn btn-ok" id="btn-reset-go" onclick="cambiarPassword()">💾 GUARDAR NUEVA CONTRASEÑA</button>
+    <button class="btn btn-volver" onclick="verPantalla('pant-login')">◀ Volver a identificar</button>
+    <div id="err3"></div>
+    <aviso>El cambio vale para la app del celular y para la de escritorio. No hace falta la contraseña anterior: verificamos tu identidad con el rol, el nombre y el email.</aviso>
+  </div>
+</div>
+
+<div class="pantalla" id="pant-registros">
+  <div class="card">
+    <h3>🗂 BASES DE DATOS</h3>
+    <input id="filtro" type="text" placeholder="🔍 Buscar por nombre o email..." oninput="buscar()">
+    <label>📍 DIRECCIÓN DE INICIO (opcional)</label>
+    <input id="origen" type="text" placeholder="Ej: Av. Los Andes 456, Posadas">
+    <aviso>Si la dejás vacía se usa la dirección registrada del empleado.</aviso>
+    <button class="btn btn-ok" id="btn-armar" onclick="armarRecorrido()" disabled>🛠 ARMAR RECORRIDO</button>
+    <button class="btn btn-volver" onclick="verPantalla('pant-login')">◀ Volver a identificar</button>
+    <div id="err2"></div>
+  </div>
+  <div id="carga-dbs"><div class="cargando">Inicie sesión para ver los registros.</div></div>
+  <div class="barra-res">
+    <div id="resumen">Seleccionados: 0</div>
+    <button class="btn btn-eco" id="btn-vermapa" style="display:none" onclick="abrirMapa()">🗺 VER MAPA ARMADO</button>
+  </div>
+</div>
+
+</main>
+
+<script>
+var cred = null;
+var seleccion = {};
+var grupos = [];
+var ultimoMapa = null;
+var filterDebounce = null;
+var gruposAbiertos = {};
+
+function toggleGrupo(gi){
+  gruposAbiertos[gi] = !gruposAbiertos[gi];
+  var el = $('grp-' + gi);
+  if (el) el.classList.toggle('abierto', gruposAbiertos[gi]);
+}
+
+function $(id){ return document.getElementById(id); }
+
+function verPantalla(id){
+  var p = document.getElementsByClassName('pantalla');
+  for (var i = 0; i < p.length; i++) p[i].classList.remove('activa');
+  $(id).classList.add('activa');
+}
+
+function esc(s){
+  return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;')
+    .replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+}
+
+function api(url, body){
+  return fetch(url, {method:'POST', headers:{'Content-Type':'application/json'},
+    body: JSON.stringify(body)}).then(function(r){ return r.json(); });
+}
+
+function identificar(){
+  var rol = $('login-rol').value;
+  var nombre = $('login-nombre').value.trim();
+  var email = $('login-email').value.trim();
+  var pass = $('login-pass').value;
+  $('err').textContent = '';
+  if (!rol || !nombre || !email || !pass) { $('err').textContent = 'Complete todos los campos.'; return; }
+  var btn = $('btn-login');
+  btn.disabled = true; btn.textContent = '⏳ Verificando...';
+  api('/identificar', {rol:rol, nombre:nombre, email:email, password:pass})
+    .then(function(j){
+      if (!j.ok) { $('err').textContent = 'Credenciales no válidas para el rol elegido.'; return; }
+      cred = {rol:rol, nombre:nombre, email:email, password:pass};
+      $('usr-info').textContent = (j.nombre || nombre) + ' — ' + rol.toUpperCase();
+      verPantalla('pant-registros');
+      cargarRegistros('');
+    })
+    .catch(function(){ $('err').textContent = 'Error de conexión.'; })
+    .finally(function(){ btn.disabled = false; btn.textContent = '🔓 INGRESAR'; });
+}
+
+function cargarRegistros(filtro){
+  if (!cred) return;
+  $('carga-dbs').innerHTML = '<div class="cargando">Consultando bases...</div>';
+  api('/registros', {rol:cred.rol, nombre:cred.nombre, email:cred.email,
+                        password:cred.password, filtro:filtro || ''})
+    .then(function(j){
+      if (!j.ok) {
+        $('carga-dbs').innerHTML = '<div class="cargando">' + esc(j.error || 'Sin acceso') + '</div>';
+        return;
+      }
+      grupos = j.grupos || [];
+      gruposAbiertos = {0: true};
+      pintarTodo();
+    })
+    .catch(function(){ $('carga-dbs').innerHTML = '<div class="cargando">Error al consultar.</div>'; });
+}
+
+function buscar(){
+  if (filterDebounce) clearTimeout(filterDebounce);
+  filterDebounce = setTimeout(function(){
+    cargarRegistros($('filtro').value.trim());
+  }, 350);
+}
+
+function pintarTodo(){
+  var total = 0;
+  var html = '';
+  if (!grupos.length) {
+    $('carga-dbs').innerHTML = '<div class="cargando">Sin registros visibles para tu rol.</div>';
+    return;
+  }
+  grupos.forEach(function(g, gi){
+    var filas = '';
+    g.registros.forEach(function(r){
+      var sel = !!seleccion[r.email];
+      if (sel) total++;
+      var emailSeguro = String(r.email || '').replace(/[^\x20-\x7e]/g, '');
+      var emailId = encodeURIComponent(emailSeguro);
+      var det = [];
+      if (r.cel) det.push('📱 ' + r.cel);
+      if (r.dir) det.push('📍 ' + r.dir);
+      filas += '<div class="fila' + (sel ? ' sel' : '') + '" id="fil-' + emailId +
+               '" onclick="toggleSel(\'' +
+               emailSeguro.replace(/'/g, '\\\u0027') + '\')">' +
+        '<input type="checkbox" ' + (sel ? 'checked' : '') +
+        ' onclick="event.stopPropagation()" onchange="toggleSel(\'' +
+        emailSeguro.replace(/'/g, '\\\u0027') + '\')">' +
+        '<div><div class="nom">' + esc(r.nombre || r.email) + '</div>' +
+        (r.email ? '<div class="det">' + esc(r.email) + '</div>' : '') +
+        (det.length ? '<div class="det">' + det.join(' · ') + '</div>' : '') +
+        '</div></div>';
+    });
+    html += '<div class="dbg" id="grp-' + gi + '"' + (gruposAbiertos[gi] ? ' abierto' : '') + '>' +
+      '<div class="dbg-head" onclick="toggleGrupo(' + gi + ')">' +
+      esc(g.display) + ' <small>' + g.registros.length + ' registro(s)</small></div>' +
+      '<div class="dbg-body">' + filas + '</div></div>';
+  });
+  $('carga-dbs').innerHTML = html;
+  $('resumen').textContent = 'Seleccionados: ' + total;
+  $('btn-armar').disabled = total === 0;
+  $('btn-vermapa').style.display = ultimoMapa ? 'block' : 'none';
+}
+
+function toggleSel(email){
+  seleccion[email] = !seleccion[email];
+  var sel = !!seleccion[email];
+  var fil = document.getElementById('fil-' + encodeURIComponent(String(email || '')));
+  if (fil) {
+    fil.classList.toggle('sel', sel);
+    var cb = fil.querySelector('input[type=checkbox]');
+    if (cb) cb.checked = sel;
+  }
+  var total = 0;
+  for (var k in seleccion) { if (seleccion[k]) total++; }
+  $('resumen').textContent = 'Seleccionados: ' + total;
+  $('btn-armar').disabled = total === 0;
+}
+
+function salir(){
+  cred = null;
+  seleccion = {};
+  grupos = [];
+  $('usr-info').textContent = '';
+  $('filtro').value = '';
+  $('origen').value = '';
+  verPantalla('pant-login');
+}
+
+function cambiarPassword(){
+  var rol = $('reset-rol').value;
+  var nombre = $('reset-nombre').value.trim();
+  var email = $('reset-email').value.trim();
+  var nueva = $('reset-nueva').value;
+  var conf = $('reset-conf').value;
+  $('err3').textContent = '';
+  if (!rol || !nombre || !email || !nueva || !conf) {
+    $('err3').textContent = 'Complete todos los campos.'; return;
+  }
+  if (nueva !== conf) { $('err3').textContent = 'Las contraseñas no coinciden.'; return; }
+  if (nueva.length < 6) { $('err3').textContent = 'Mínimo 6 caracteres.'; return; }
+  var btn = $('btn-reset-go');
+  btn.disabled = true; btn.textContent = '⏳ Guardando...';
+  api('/cambiar_password', {rol:rol, nombre:nombre, email:email, nueva:nueva})
+    .then(function(j){
+      if (!j.ok) { $('err3').textContent = '⚠ ' + (j.error || 'No se pudo cambiar'); return; }
+      $('err3').textContent = '✅ Contraseña cambiada. Ya podés ingresar con la nueva.';
+      $('reset-nombre').value = ''; $('reset-email').value = '';
+      $('reset-nueva').value = ''; $('reset-conf').value = '';
+      setTimeout(function(){ verPantalla('pant-login'); }, 1500);
+    })
+    .catch(function(){ $('err3').textContent = 'Error de conexión.'; })
+    .finally(function(){ btn.disabled = false; btn.textContent = '💾 GUARDAR NUEVA CONTRASEÑA'; });
+}
+
+function armarRecorrido(){
+  if (!cred) return;
+  var emails = Object.keys(seleccion).filter(function(e){ return seleccion[e]; });
+  if (!emails.length) { $('err2').textContent = 'Seleccioná al menos un registro.'; return; }
+  var btn = $('btn-armar');
+  btn.disabled = true;
+  $('err2').textContent = '⏳ Geocodificando y armando el mapa...';
+  api('/armar_recorrido', {
+    rol: cred.rol, nombre: cred.nombre, email: cred.email, password: cred.password,
+    emails: emails, origen: $('origen').value.trim()
+  }).then(function(j){
+    if (!j.ok) { $('err2').textContent = '⚠ ' + (j.error || 'No se pudo armar'); return; }
+    ultimoMapa = j.archivo || 'recorrido.html';
+    var mensaje = '✅ Mapa armado con ' + j.destinos + ' destino(s).';
+    if (j.avisos && j.avisos.length) {
+      mensaje = '⚠ ' + j.avisos.length + ' registro(s) sin ubicación (aparecerán en 🚫): ' +
+        j.avisos.join('; ') + '. Corregí sus direcciones en la base y rearmá.';
+    }
+    $('err2').textContent = mensaje;
+    $('btn-vermapa').style.display = 'block';
+  }).catch(function(){
+    $('err2').textContent = '⚠ Error al armar el recorrido.';
+  }).finally(function(){
+    btn.disabled = false;
+  });
+}
+
+function abrirMapa(){
+  if (!ultimoMapa) return;
+  window.location.href = '/' + ultimoMapa;
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulario de Pago - Salud Natura</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>Formulario de Pago</h1>
+
+    <h2>Compras Pendientes</h2>
+    <table border="1" cellpadding="8" style="width:100%; border-collapse:collapse; margin-bottom:20px;">
+      <thead>
+        <tr>
+          <th>Producto</th>
+          <th>Cantidad</th>
+          <th>Precio Unitario</th>
+          <th>Status</th>
+          <th>Comentarios</th>
+          <th>Fecha</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% if compras %}
+          {% for c in compras %}
+          <tr>
+            <td>{{ c[0] }}</td>
+            <td>{{ c[1] }}</td>
+            <td>${{ c[2] }}</td>
+            <td>{{ c[3] }}</td>
+            <td>{{ c[4] }}</td>
+            <td>{{ c[5] }}</td>
+          </tr>
+          {% endfor %}
+        {% else %}
+          <tr><td colspan="6" style="text-align:center;">No hay compras registradas</td></tr>
+        {% endif %}
+      </tbody>
+    </table>
+
+    <h2>Registrar Pago</h2>
+    <form action="/pagar" method="post">
+      <label for="comprador">Nombre del comprador:</label><br>
+      <input type="text" id="comprador" name="comprador" required><br><br>
+      <label for="total">Total a pagar:</label><br>
+      <input type="text" id="total" name="total" required><br><br>
+      <button type="submit">Registrar Pago</button>
+    </form>
+  </div>
+</body>
+</html>
